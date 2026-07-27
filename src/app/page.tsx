@@ -4,6 +4,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
+import ScrollExpandHero from '@/components/ui/ScrollExpandHero';
 
 interface CategoryCard {
   id: number;
@@ -110,29 +111,21 @@ export default function HomePage() {
 
   return (
     <div className="w-full overflow-hidden font-barlow">
-      {/* Hero Section */}
-      <section className="relative w-full lg:min-h-screen text-white overflow-hidden">
-        {/* Background Video */}
-        <video
-          autoPlay
-          loop
-          muted
-          playsInline
-          className="absolute top-0 left-0 w-full h-full object-cover"
-          poster="https://tancoffeeindia.com/slider1.jpg">
-          
-          <source src="https://tancoffeeindia.com/assets/bg-video-CAeRS4ke.mp4" type="video/mp4" />
-        </video>
-        <div className="absolute inset-0 bg-black/60 z-10"></div>
-
-        {/* Navigation */}
-        <div className="relative z-30">
+      {/* Hero Section with Scroll Expansion */}
+      <section className="relative w-full text-white">
+        {/* Navigation floats above the hero at all times */}
+        <div className="absolute top-0 left-0 right-0 z-50">
           <Navigation />
         </div>
 
-        {/* Hero Content */}
-        <div className="relative z-20 min-h-[70vh] md:min-h-[60vh] flex items-end justify-center px-4 sm:px-6 lg:px-8 py-6 text-center">
-          <div className="max-w-2xl px-4">
+        <ScrollExpandHero
+          videoSrc="https://tancoffeeindia.com/assets/bg-video-CAeRS4ke.mp4"
+          videoPoster="https://tancoffeeindia.com/slider1.jpg"
+          bgImageSrc="https://res.cloudinary.com/dypniaoxa/image/upload/f_auto,q_auto/v1782987861/nvnitnogywr7z3wtzbnl.webp"
+          bgOverlayOpacity={0.6}
+        >
+          {/* Original Tan Coffee hero content */}
+          <div className="max-w-2xl px-4 text-center">
             <p className="text-sm md:text-lg lg:text-xl font-poppins italic mb-3 font-light">- Welcome to TAN Coffee -</p>
             <h1 className="text-3xl md:text-4xl lg:text-5xl font-medium mb-6">OUR PASSION IS IN OUR COFFEE</h1>
             <p className="mb-6 text-xs md:text-sm lg:text-lg font-light text-gray-300">
@@ -151,15 +144,15 @@ export default function HomePage() {
               </Link>
             </div>
           </div>
-        </div>
 
-        {/* Scroll indicator */}
-        <div className="absolute bottom-6 left-1/2 transform -translate-x-1/2 z-20 flex flex-col items-center gap-1 opacity-70">
-          <div className="w-px h-8 bg-white/60 animate-pulse"></div>
-          <svg className="w-4 h-4 text-white/60" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
-          </svg>
-        </div>
+          {/* Scroll indicator */}
+          <div className="mt-8 flex flex-col items-center gap-1 opacity-70">
+            <div className="w-px h-8 bg-white/60 animate-pulse"></div>
+            <svg className="w-4 h-4 text-white/60" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+            </svg>
+          </div>
+        </ScrollExpandHero>
       </section>
 
       {/* Our Story Section */}
