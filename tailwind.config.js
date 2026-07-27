@@ -8,27 +8,21 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        tan: {
-          primary: '#AD632E',
-          secondary: '#A4713B',
-          cream: '#F2DCB4',
-          'cream-dark': '#E0C49A',
-          'cream-light': '#d9cba0',
-          bg: '#faf7f2',
-          border: '#C5A480',
-          text: '#f3e9d2',
-          gold: '#d9cba0',
-          brown: '#4b3b2b',
-        },
-        primary: {
-          light: '#4da6ff',
-          DEFAULT: '#0078ff',
-          dark: '#0057b8',
-        },
-        secondary: {
-          light: '#f8f9fa',
-          DEFAULT: '#e9ecef',
-          dark: '#dee2e6',
+        ts: {
+          primary: '#3FBFBF',
+          'primary-dark': '#2EA8A8',
+          'primary-light': '#7AD4D4',
+          'primary-pale': '#B8E8E8',
+          bg: '#F5EDDA',
+          'bg-secondary': '#FAF6EC',
+          'bg-tertiary': '#EDE5D0',
+          'text-heading': '#1A1A17',
+          'text-body': '#3D3D38',
+          'text-muted': '#6B6B63',
+          border: '#D9D2C1',
+          'border-subtle': '#E8E2D4',
+          'accent-rose': '#E8A0B4',
+          'accent-rose-soft': '#F0C4D0',
         },
       },
       fontFamily: {

@@ -103,11 +103,11 @@ html {
 }
 
 ::-webkit-scrollbar-track {
-    background: #faf7f2;
+    background: #F5EDDA;
 }
 
 ::-webkit-scrollbar-thumb {
-    background: #AD632E;
+    background: #3FBFBF;
     border-radius: 3px;
 }
 
@@ -123,7 +123,7 @@ html {
     left: 0;
     width: 0;
     height: 1px;
-    background-color: #F2DCB4;
+    background-color: #7AD4D4;
     transition: width 0.3s ease;
 }
 
@@ -143,7 +143,7 @@ html {
 }
 
 .menu-scroll::-webkit-scrollbar-thumb {
-    background: #AD632E;
+    background: #3FBFBF;
     border-radius: 2px;
 }
 
@@ -185,5 +185,5 @@ html {
 
 /* Footer input caret fix */
 .footer-input {
-    caret-color: #F2DCB4 !important;
+    caret-color: #FAF6EC !important;
 }

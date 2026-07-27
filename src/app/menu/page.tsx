@@ -23,7 +23,7 @@ const menuPages = [
 
 export default function MenuPage() {
   return (
-    <div className="font-barlow bg-[#faf7f2] max-w-[100vw]">
+    <div className="font-barlow bg-[#F5EDDA] max-w-[100vw]">
       <Navigation />
       <div className="min-h-[90vh] max-w-[100vw]">
         <div className="menu-scroll" style={{ maxHeight: '90vh', marginTop: '20px', overflowY: 'scroll', padding: '1rem' }}>

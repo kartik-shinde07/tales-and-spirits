@@ -133,12 +133,12 @@ export default function HomePage() {
             </p>
             <div className="flex flex-col items-center md:flex-row gap-3 justify-center font-poppins">
               <Link href="/menu">
-                <button className="bg-[#AD632E] text-[#F2DCB4] px-6 py-2 w-auto text-sm sm:text-base rounded-md hover:bg-[#A4713B] transition-colors">
+                <button className="bg-[#3FBFBF] text-[#F5EDDA] px-6 py-2 w-auto text-sm sm:text-base rounded-md hover:bg-[#2EA8A8] transition-colors">
                   VIEW OUR MENU
                 </button>
               </Link>
               <Link href="/contact">
-                <button className="bg-[#AD632E] text-nowrap text-[#F2DCB4] px-6 py-2 w-auto text-sm sm:text-base rounded-md hover:bg-[#A4713B] transition-colors">
+                <button className="bg-[#3FBFBF] text-nowrap text-[#F5EDDA] px-6 py-2 w-auto text-sm sm:text-base rounded-md hover:bg-[#2EA8A8] transition-colors">
                   PARTNER WITH US
                 </button>
               </Link>
@@ -156,7 +156,7 @@ export default function HomePage() {
       </section>
 
       {/* Our Story Section */}
-      <div className="bg-white w-full px-4 md:px-10 py-6 pt-16 flex flex-col lg:flex-row items-center justify-center gap-10">
+      <div className="bg-[#F5EDDA] w-full px-4 md:px-10 py-6 pt-16 flex flex-col lg:flex-row items-center justify-center gap-10">
         {/* Slider */}
         <div className="w-full lg:w-1/2 rounded-lg overflow-hidden shadow-lg">
           <div className="relative w-full" style={{ aspectRatio: '16/10' }}>
@@ -172,13 +172,13 @@ export default function HomePage() {
             )}
           </div>
           {/* Dots */}
-          <div className="flex justify-center gap-2 py-3 bg-white">
+          <div className="flex justify-center gap-2 py-3 bg-[#F5EDDA]">
             {sliderImages.map((_, idx) =>
             <button
               key={idx}
               onClick={() => setCurrentSlide(idx)}
               className={`w-2 h-2 rounded-full transition-colors ${
-              idx === currentSlide ? 'bg-[#AD632E]' : 'bg-gray-300'}`
+              idx === currentSlide ? 'bg-[#3FBFBF]' : 'bg-[#D9D2C1]'}`
               }
               aria-label={`Go to slide ${idx + 1}`} />
 
@@ -196,18 +196,18 @@ export default function HomePage() {
             transition: 'opacity 0.8s ease, transform 0.8s ease'
           }}>
           
-          <h2 className="text-4xl font-extrabold text-black leading-snug mt-2">IF IT&apos;S COFFEE, IT&apos;S TAN</h2>
-          <p className="text-gray-600 text-[0.9rem] md:text-[1.1rem] mt-6">
+          <h2 className="text-4xl font-extrabold text-[#1A1A17] leading-snug mt-2">IF IT&apos;S COFFEE, IT&apos;S TAN</h2>
+          <p className="text-[#3D3D38] text-[0.9rem] md:text-[1.1rem] mt-6">
             In 2023, two friends—<strong>Shivank Verma</strong> and <strong>Nishant Mitthal</strong>—looked around the coffee scene in Delhi and saw the same story on repeat: overpriced global chains with impersonal vibes, and local joints that missed the mark on quality or ambience. The duo knew that India, with its rich coffee estates and a rising wave of Gen Z culture, was ready for something better—something authentically Indian yet globally aspirational.
           </p>
-          <p className="text-gray-600 text-[0.9rem] md:text-[1.1rem] mt-4">
+          <p className="text-[#3D3D38] text-[0.9rem] md:text-[1.1rem] mt-4">
             And so, <strong>Tan Coffee</strong> was born—a coffee chain that doesn&apos;t just serve coffee—but curates conversations, sparks creativity, and celebrates modern India and its evolving coffee culture.
           </p>
-          <p className="text-gray-600 text-[0.9rem] md:text-[1.1rem] mt-4">
+          <p className="text-[#3D3D38] text-[0.9rem] md:text-[1.1rem] mt-4">
             In a market crowded with predictable café chains and cookie-cutter coffee menus, <strong>Tan Coffee</strong> is brewing something refreshingly different. The brand is disrupting the Indian coffee landscape with its distinct personality.
           </p>
           <Link href="/about">
-            <button className="bg-[#AD632E] hover:bg-[#A4713B] text-[#F2DCB4] mt-6 px-6 py-3 rounded font-semibold transition-all duration-300">
+            <button className="bg-[#3FBFBF] hover:bg-[#2EA8A8] text-[#F5EDDA] mt-6 px-6 py-3 rounded font-semibold transition-all duration-300">
               DISCOVER OUR STORY
             </button>
           </Link>
@@ -215,7 +215,7 @@ export default function HomePage() {
       </div>
 
       {/* Categories Section */}
-      <div className="bg-white flex items-center justify-center py-14 pb-6">
+      <div className="bg-[#F5EDDA] flex items-center justify-center py-14 pb-6">
         <div className="flex flex-wrap justify-center z-[100] gap-8">
           {categories.map((cat) =>
           <div key={cat.id} className="flip-card perspective">
@@ -256,7 +256,7 @@ export default function HomePage() {
       </div>
 
       {/* Instagram Section */}
-      <div className="w-full bg-gradient-to-b from-white to-gray-100 flex flex-col items-center px-4 py-8 pb-12">
+      <div className="w-full bg-gradient-to-b from-[#F5EDDA] to-[#EDE5D0] flex flex-col items-center px-4 py-8 pb-12">
         <div className="w-full max-w-6xl">
           <iframe
             className="instagram-media w-full"
