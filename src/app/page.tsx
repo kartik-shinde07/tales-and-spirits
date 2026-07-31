@@ -124,12 +124,12 @@ export default function HomePage() {
           bgImageSrc="https://res.cloudinary.com/dypniaoxa/image/upload/f_auto,q_auto/v1782987861/nvnitnogywr7z3wtzbnl.webp"
           bgOverlayOpacity={0.6}
         >
-          {/* Original Tan Coffee hero content */}
+          {/* Tales & Spirits hero content */}
           <div className="max-w-2xl px-4 text-center">
-            <p className="text-sm md:text-lg lg:text-xl font-poppins italic mb-3 font-light">- Welcome to TAN Coffee -</p>
-            <h1 className="text-3xl md:text-4xl lg:text-5xl font-medium mb-6">OUR PASSION IS IN OUR COFFEE</h1>
+            <p className="text-sm md:text-lg lg:text-xl font-poppins italic mb-3 font-light">- Welcome to Tales & Spirits -</p>
+            <h1 className="text-3xl md:text-4xl lg:text-5xl font-medium mb-6">CRAFTED FLAVOURS &amp; MEMORABLE STORIES</h1>
             <p className="mb-6 text-xs md:text-sm lg:text-lg font-light text-gray-300">
-              Tan Coffee isn&apos;t just a place—it&apos;s a journey of aroma, taste, and experience. Whether you&apos;re meeting friends, working solo, or simply craving a perfect cup, Tan Coffee is your go-to destination for specialty brews and soulful bites.
+              Tales &amp; Spirits isn&apos;t just a bistro—it&apos;s an all-day social lounge where artisan brews, gourmet culinary creations, and craft beverages meet. Whether you&apos;re gathering with friends, celebrating special moments, or indulging in artisanal coffee and food, Tales &amp; Spirits is your ultimate sanctuary.
             </p>
             <div className="flex flex-col items-center md:flex-row gap-3 justify-center font-poppins">
               <Link href="/menu">
@@ -139,7 +139,7 @@ export default function HomePage() {
               </Link>
               <Link href="/contact">
                 <button className="bg-[#3FBFBF] text-nowrap text-[#F5EDDA] px-6 py-2 w-auto text-sm sm:text-base rounded-md hover:bg-[#2EA8A8] transition-colors">
-                  PARTNER WITH US
+                  RESERVE A TABLE
                 </button>
               </Link>
             </div>
@@ -196,15 +196,15 @@ export default function HomePage() {
             transition: 'opacity 0.8s ease, transform 0.8s ease'
           }}>
           
-          <h2 className="text-4xl font-extrabold text-[#1A1A17] leading-snug mt-2">IF IT&apos;S COFFEE, IT&apos;S TAN</h2>
+          <h2 className="text-4xl font-extrabold text-[#1A1A17] leading-snug mt-2">WHERE STORIES BEGIN &amp; SPIRITS SOAR</h2>
           <p className="text-[#3D3D38] text-[0.9rem] md:text-[1.1rem] mt-6">
-            In 2023, two friends—<strong>Shivank Verma</strong> and <strong>Nishant Mitthal</strong>—looked around the coffee scene in Delhi and saw the same story on repeat: overpriced global chains with impersonal vibes, and local joints that missed the mark on quality or ambience. The duo knew that India, with its rich coffee estates and a rising wave of Gen Z culture, was ready for something better—something authentically Indian yet globally aspirational.
+            Tales &amp; Spirits was born from a simple yet ambitious vision: to create an all-day bistro and social dining destination where culinary excellence, artisanal beverages, European café aesthetics, and warm hospitality come together seamlessly.
           </p>
           <p className="text-[#3D3D38] text-[0.9rem] md:text-[1.1rem] mt-4">
-            And so, <strong>Tan Coffee</strong> was born—a coffee chain that doesn&apos;t just serve coffee—but curates conversations, sparks creativity, and celebrates modern India and its evolving coffee culture.
+            And so, <strong>Tales &amp; Spirits</strong> was created—a café lounge that doesn&apos;t just serve food and drinks—but curates conversations, sparks creativity, and celebrates modern India and its evolving café culture.
           </p>
           <p className="text-[#3D3D38] text-[0.9rem] md:text-[1.1rem] mt-4">
-            In a market crowded with predictable café chains and cookie-cutter coffee menus, <strong>Tan Coffee</strong> is brewing something refreshingly different. The brand is disrupting the Indian coffee landscape with its distinct personality.
+            In a market crowded with predictable café chains, <strong>Tales &amp; Spirits</strong> offers something refreshingly unique. From artisanal mocktails and handcrafted coffees to wood-fired pizzas, gourmet pastas, and decadent desserts, every offering reflects our commitment to craftsmanship.
           </p>
           <Link href="/about">
             <button className="bg-[#3FBFBF] hover:bg-[#2EA8A8] text-[#F5EDDA] mt-6 px-6 py-3 rounded font-semibold transition-all duration-300">
@@ -260,10 +260,10 @@ export default function HomePage() {
         <div className="w-full max-w-6xl">
           <iframe
             className="instagram-media w-full"
-            src="https://www.instagram.com/tancoffeeindia/embed/?cr=1&v=14"
+            src="https://www.instagram.com/talesnspirits/embed/?cr=1&v=14"
             allowFullScreen={true}
             frameBorder="0"
-            height="989"
+            height="700"
             scrolling="no"
             style={{
               background: 'white',

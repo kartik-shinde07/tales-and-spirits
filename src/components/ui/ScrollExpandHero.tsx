@@ -161,7 +161,7 @@ const ScrollExpandHero = ({
           >
             <img
               src={bgImageSrc}
-              alt="Tan Coffee background"
+              alt="Tales & Spirits background"
               className="w-full h-full object-cover"
               style={{ minHeight: '100vh' }}
             />

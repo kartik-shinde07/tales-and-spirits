@@ -1,16 +1,18 @@
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 
 export default function NotFound() {
   return (
     <div className="font-barlow min-h-screen bg-[#F5EDDA] flex flex-col items-center justify-center text-center px-4">
       {/* Logo */}
       <div className="mb-8">
-        <img
-          src="https://tancoffeeindia.com/tan.jpg"
-          alt="Tales & Spirits Logo"
-          className="w-24 h-24 rounded-full mx-auto border-4 border-[#3FBFBF] shadow-lg" />
-        
+        <Image
+          src="/images/logo/tns_logo.png"
+          alt="Tales & Spirits"
+          width={143}
+          height={143}
+          className="w-[143px] h-auto mx-auto object-contain" />
       </div>
 
       {/* 404 Text */}

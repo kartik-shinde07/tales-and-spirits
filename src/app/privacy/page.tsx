@@ -10,7 +10,7 @@ export default function PrivacyPage() {
           This Privacy Policy describes how TALES & SPIRITS (Jazz &amp; Blues Hospitality LLP) collects, uses, and shares information about you when you use our services.
         </p>
         <p className="text-[#3D3D38] leading-relaxed mt-4">
-          For any privacy-related queries, please contact us at contact@tancoffeeindia.com
+          For any privacy-related queries, please contact us at contact@talesnspirits.com
         </p>
         <a href="/" className="inline-block mt-8 bg-gradient-to-br from-[#3FBFBF] to-[#2EA8A8] text-[#F5EDDA] px-8 py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
           Back to Home

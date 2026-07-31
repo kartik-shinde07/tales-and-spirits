@@ -8,8 +8,8 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: 'India Based Coffee Chain || Tan Coffee India || Arabica Coffee Brewing Now',
-  description: 'Tan Coffee India - A coffee chain that curates conversations, sparks creativity, and celebrates modern India and its evolving coffee culture.',
+  title: 'Tales & Spirits || Premium Café Lounge & Culinary Destination',
+  description: 'Tales & Spirits - A café lounge that curates conversations, sparks creativity, and celebrates modern India with artisan brews, gourmet food, and craft cocktails.',
   icons: {
     icon: [
       { url: '/favicon.ico', type: 'image/x-icon' }

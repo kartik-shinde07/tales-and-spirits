@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { usePathname } from 'next/navigation';
 
 export default function Navigation() {
@@ -41,9 +42,9 @@ export default function Navigation() {
             </div>
 
             {/* Center Logo */}
-            <div className="w-32 mx-4">
-              <Link className="absolute left-1/2 transform -translate-x-1/2 -top-4 bg-white rounded-full w-32 border-[#B8E8E8] border-2 flex items-center justify-center shadow-lg z-10" href="/">
-                <img src="https://tancoffeeindia.com/tan.jpg" alt="Tales & Spirits Logo" className="w-32 object-contain rounded-full" />
+            <div className="w-[190px] mx-4">
+              <Link className="absolute left-1/2 transform -translate-x-1/2 -top-[44px] w-[190px] flex items-center justify-center z-10" href="/">
+                <Image src="/images/logo/tns_logo.png" alt="Tales & Spirits" width={190} height={190} priority={true} className="w-[190px] h-auto object-contain overflow-visible" />
               </Link>
             </div>
 
@@ -82,8 +83,8 @@ export default function Navigation() {
               </svg>
             </button>
           </div>
-          <Link className="absolute left-1/2 transform -translate-x-1/2 z-[100] -top-2 rounded-full w-28 bg-gradient-to-br from-[#3FBFBF] to-[#2EA8A8] p-[10px] flex items-center justify-center shadow-lg" href="/">
-            <img src="https://tancoffeeindia.com/tan.jpg" alt="logo" className="w-28 h-24 object-cover rounded-full" />
+          <Link className="absolute left-1/2 transform -translate-x-1/2 z-[100] -top-8 w-[170px] flex items-center justify-center" href="/">
+            <Image src="/images/logo/tns_logo.png" alt="Tales & Spirits" width={170} height={170} priority={true} className="w-[170px] h-auto object-contain overflow-visible" />
           </Link>
           <div className="flex items-center space-x-4">
             <svg stroke="currentColor" fill="currentColor" strokeWidth="0" viewBox="0 0 16 16" className="text-2xl hover:text-[#F5EDDA] cursor-pointer" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
