@@ -145,6 +145,11 @@ const ScrollExpandHero = ({
   const contentOpacity = Math.max(1 - scrollProgress * 2.8, 0);
   const contentVisible = contentOpacity > 0.01;
 
+  // Unexpanded top Y position (176px top padding + half video height) so top edge of video aligns at Y=176px (floating logo above)
+  const baseTop = isMobile ? 150 + initialH / 2 : 176 + initialH / 2;
+  const targetTop = viewportSize.h / 2;
+  const currentTop = baseTop + scrollProgress * (targetTop - baseTop);
+
   return (
     <div
       ref={sectionRef}
@@ -174,11 +179,12 @@ const ScrollExpandHero = ({
 
           <div className="w-full flex flex-col items-center justify-start relative z-10">
             {/* Full-height viewport container */}
-            <div className="flex flex-col items-center justify-center w-full h-[100dvh] relative">
+            <div className="flex flex-col items-center justify-start w-full min-h-[100dvh] relative">
               {/* Expanding video box — grows to fill entire viewport */}
               <div
-                className="absolute z-0 top-1/2 left-1/2 overflow-hidden"
+                className="absolute z-0 left-1/2 overflow-hidden"
                 style={{
+                  top: `${currentTop}px`,
                   width: `${mediaWidth}px`,
                   height: `${mediaHeight}px`,
                   maxWidth: '100vw',
@@ -188,7 +194,7 @@ const ScrollExpandHero = ({
                   boxShadow: shadowOpacity > 0
                     ? `0px 0px 50px rgba(0, 0, 0, ${shadowOpacity})`
                     : 'none',
-                  willChange: 'width, height, border-radius',
+                  willChange: 'top, width, height, border-radius',
                 }}
               >
                 <div className="relative w-full h-full pointer-events-none">
@@ -218,7 +224,7 @@ const ScrollExpandHero = ({
 
               {/* Hero content — fades out as user scrolls, fully gone before fullscreen */}
               <div
-                className="relative z-10 flex flex-col items-center justify-end w-full h-full px-4 sm:px-6 lg:px-8 pb-16"
+                className="relative z-10 flex flex-col items-center justify-start w-full h-full px-4 sm:px-6 lg:px-8 pt-36 lg:pt-44 pb-6 lg:pb-8"
                 style={{
                   opacity: contentOpacity,
                   visibility: contentVisible ? 'visible' : 'hidden',

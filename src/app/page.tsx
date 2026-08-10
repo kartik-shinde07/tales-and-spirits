@@ -124,29 +124,129 @@ export default function HomePage() {
           bgImageSrc="https://res.cloudinary.com/dypniaoxa/image/upload/f_auto,q_auto/v1782987861/nvnitnogywr7z3wtzbnl.webp"
           bgOverlayOpacity={0.6}
         >
-          {/* Tales & Spirits hero content */}
-          <div className="max-w-2xl px-4 text-center">
-            <p className="text-sm md:text-lg lg:text-xl font-poppins italic mb-3 font-light">- Welcome to Tales & Spirits -</p>
-            <h1 className="text-3xl md:text-4xl lg:text-5xl font-medium mb-6">CRAFTED FLAVOURS &amp; MEMORABLE STORIES</h1>
-            <p className="mb-6 text-xs md:text-sm lg:text-lg font-light text-gray-300">
-              Tales &amp; Spirits isn&apos;t just a bistro—it&apos;s an all-day social lounge where artisan brews, gourmet culinary creations, and craft beverages meet. Whether you&apos;re gathering with friends, celebrating special moments, or indulging in artisanal coffee and food, Tales &amp; Spirits is your ultimate sanctuary.
-            </p>
-            <div className="flex flex-col items-center md:flex-row gap-3 justify-center font-poppins">
-              <Link href="/menu">
-                <button className="bg-[#3FBFBF] text-[#F5EDDA] px-6 py-2 w-auto text-sm sm:text-base rounded-md hover:bg-[#2EA8A8] transition-colors">
-                  VIEW OUR MENU
-                </button>
-              </Link>
-              <Link href="/contact">
-                <button className="bg-[#3FBFBF] text-nowrap text-[#F5EDDA] px-6 py-2 w-auto text-sm sm:text-base rounded-md hover:bg-[#2EA8A8] transition-colors">
-                  RESERVE A TABLE
-                </button>
-              </Link>
+          {/* Tales & Spirits 3-Column Hero Content */}
+          <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            {/* Desktop: 3 Columns (items-start alignment). Mobile/Tablet: Stacked vertically */}
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start min-h-[58vh] pt-2 pb-4">
+              
+              {/* LEFT COLUMN: Welcome Text, Main Heading, Description & Dividers */}
+              <div className="lg:col-span-4 flex flex-col justify-start text-center lg:text-left z-20 space-y-4 max-w-xl mx-auto lg:mx-0 pt-2">
+                <div className="flex flex-col items-center lg:items-start space-y-2">
+                  <p className="text-sm sm:text-base lg:text-lg font-poppins italic font-light text-[#F5EDDA]">
+                    - Welcome to Tales &amp; Spirits -
+                  </p>
+                  <div className="w-12 h-[2px] bg-[#3FBFBF]/80 my-1"></div>
+                </div>
+
+                <h1 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-medium tracking-tight leading-snug text-white">
+                  CRAFTED FLAVOURS &amp; MEMORABLE STORIES
+                </h1>
+
+                <div className="w-16 h-[1px] bg-white/30 my-2 mx-auto lg:mx-0"></div>
+
+                <p className="text-xs sm:text-sm lg:text-base font-light text-gray-200 leading-relaxed">
+                  Tales &amp; Spirits isn&apos;t just a bistro—it&apos;s an all-day social lounge where artisan brews, gourmet culinary creations, and craft beverages meet. Whether you&apos;re gathering with friends, celebrating special moments, or indulging in artisanal coffee and food, Tales &amp; Spirits is your ultimate sanctuary.
+                </p>
+
+                {/* Buttons on Mobile/Tablet view */}
+                <div className="flex flex-col sm:flex-row gap-3 justify-center lg:hidden pt-4 font-poppins">
+                  <Link href="/menu">
+                    <button className="bg-[#3FBFBF] text-[#F5EDDA] px-6 py-2.5 text-xs sm:text-sm font-semibold rounded-md hover:bg-[#2EA8A8] transition-colors w-full sm:w-auto uppercase tracking-wider shadow-md">
+                      VIEW OUR MENU
+                    </button>
+                  </Link>
+                  <Link href="/reserve">
+                    <button className="bg-[#3FBFBF] text-[#F5EDDA] px-6 py-2.5 text-xs sm:text-sm font-semibold rounded-md hover:bg-[#2EA8A8] transition-colors w-full sm:w-auto uppercase tracking-wider shadow-md">
+                      RESERVE A TABLE
+                    </button>
+                  </Link>
+                </div>
+              </div>
+
+              {/* CENTER COLUMN: Center Portrait Video + CTA Buttons 32px BELOW Video */}
+              <div className="lg:col-span-4 flex flex-col items-center justify-start h-[470px] lg:h-[485px] relative pointer-events-none">
+                {/* Video occupies 400px top area from ScrollExpandHero */}
+                <div className="mt-[432px] pointer-events-auto z-20">
+                  <div className="hidden lg:flex flex-row gap-4 justify-center font-poppins">
+                    <Link href="/menu">
+                      <button className="bg-[#3FBFBF] text-[#F5EDDA] px-6 py-2.5 text-xs sm:text-sm font-semibold rounded-md hover:bg-[#2EA8A8] transition-colors uppercase tracking-wider shadow-xl hover:scale-105 transform">
+                        VIEW OUR MENU
+                      </button>
+                    </Link>
+                    <Link href="/reserve">
+                      <button className="bg-[#3FBFBF] text-nowrap text-[#F5EDDA] px-6 py-2.5 text-xs sm:text-sm font-semibold rounded-md hover:bg-[#2EA8A8] transition-colors uppercase tracking-wider shadow-xl hover:scale-105 transform">
+                        RESERVE A TABLE
+                      </button>
+                    </Link>
+                  </div>
+                </div>
+              </div>
+
+              {/* RIGHT COLUMN: Premium Feature List aligned to top baseline */}
+              <div className="lg:col-span-4 flex flex-col justify-start text-left z-20 max-w-xl mx-auto lg:mx-0 bg-black/30 backdrop-blur-sm lg:bg-transparent lg:backdrop-blur-none p-5 lg:p-0 rounded-2xl border border-white/10 lg:border-none pt-2">
+                <div className="flex flex-col items-center lg:items-start space-y-2 mb-4">
+                  <p className="text-sm sm:text-base lg:text-lg font-poppins italic font-light text-[#F5EDDA]">
+                    - The Experience -
+                  </p>
+                  <div className="w-12 h-[2px] bg-[#3FBFBF]/80 my-1"></div>
+                </div>
+                
+                <div className="space-y-3 text-white">
+                  <div className="flex items-start gap-3 border-b border-white/10 pb-2.5">
+                    <span className="text-xl shrink-0">🍽️</span>
+                    <div>
+                      <h4 className="text-sm font-bold text-[#F5EDDA] tracking-wide">All Day Bistro</h4>
+                      <p className="text-xs text-gray-300 font-light leading-snug">Breakfast, lunch &amp; dinner served fresh every day.</p>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-3 border-b border-white/10 pb-2.5">
+                    <span className="text-xl shrink-0">☕</span>
+                    <div>
+                      <h4 className="text-sm font-bold text-[#F5EDDA] tracking-wide">Artisan Coffee</h4>
+                      <p className="text-xs text-gray-300 font-light leading-snug">Expertly brewed coffee using premium beans.</p>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-3 border-b border-white/10 pb-2.5">
+                    <span className="text-xl shrink-0">🍸</span>
+                    <div>
+                      <h4 className="text-sm font-bold text-[#F5EDDA] tracking-wide">Signature Cocktails</h4>
+                      <p className="text-xs text-gray-300 font-light leading-snug">Crafted drinks inspired by timeless classics.</p>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-3 border-b border-white/10 pb-2.5">
+                    <span className="text-xl shrink-0">🍕</span>
+                    <div>
+                      <h4 className="text-sm font-bold text-[#F5EDDA] tracking-wide">Gourmet Food</h4>
+                      <p className="text-xs text-gray-300 font-light leading-snug">Handcrafted pizzas, pasta and continental cuisine.</p>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-3 border-b border-white/10 pb-2.5">
+                    <span className="text-xl shrink-0">🎵</span>
+                    <div>
+                      <h4 className="text-sm font-bold text-[#F5EDDA] tracking-wide">Live Music &amp; Events</h4>
+                      <p className="text-xs text-gray-300 font-light leading-snug">Weekend performances and memorable evenings.</p>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-3">
+                    <span className="text-xl shrink-0">📍</span>
+                    <div>
+                      <h4 className="text-sm font-bold text-[#F5EDDA] tracking-wide">Multiple Locations</h4>
+                      <p className="text-xs text-gray-300 font-light leading-snug">Visit the nearest Tales &amp; Spirits branch.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
             </div>
           </div>
 
           {/* Scroll indicator */}
-          <div className="mt-8 flex flex-col items-center gap-1 opacity-70">
+          <div className="mt-4 flex flex-col items-center gap-1 opacity-70">
             <div className="w-px h-8 bg-white/60 animate-pulse"></div>
             <svg className="w-4 h-4 text-white/60" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
